@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>午夜三区 | 深夜影像栏目与久干免费观看指南</title>
+<meta name="description" content="午夜三区是聚焦深夜影像与都市夜生活的品牌栏目，提供久干免费观看精选内容、深夜观影指南与创作团队故事。">
+<meta name="keywords" content="午夜三区,久干免费观看,深夜影像,午夜栏目,夜间观影">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.midnight-three.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="午夜三区 | 深夜影像栏目与久干免费观看指南">
+<meta property="og:description" content="午夜三区聚焦深夜影像与都市夜生活，提供久干免费观看精选内容与观影指南。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "午夜三区",
+  "alternateName": "Midnight Three Zone",
+  "url": "https://www.midnight-three.example/",
+  "description": "午夜三区是聚焦深夜影像与都市夜生活的品牌栏目，提供久干免费观看精选内容。",
+  "slogan": "把凌晨三点留给好看的故事",
+  "sameAs": ["https://www.midnight-three.example/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#2b2a6e;
+  --brand-2:#4b3fa8;
+  --accent:#e0a24a;
+  --accent-soft:#f6e2c3;
+  --ink:#1d1c2b;
+  --ink-soft:#4a4860;
+  --line:#d9d6ea;
+  --bg:#f4f3fa;
+  --bg-2:#ffffff;
+  --night:#191837;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(43,42,110,.12);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .25vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;color:var(--ink)}
+h1{font-size:clamp(1.9rem,1.2rem + 2.6vw,3.1rem);letter-spacing:.5px}
+h2{font-size:clamp(1.4rem,1.1rem + 1.2vw,2.1rem)}
+h3{font-size:clamp(1.05rem,.95rem + .5vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,243,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.1rem;color:var(--brand)}
+.brand-mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;font-size:.95rem;
+  box-shadow:0 4px 12px rgba(75,63,168,.35);
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:var(--bg-2);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 80% -10%,#3b3592 0%,transparent 60%),
+             linear-gradient(160deg,var(--night) 0%,#232148 55%,#2b2a6e 100%);
+  color:#e9e7f8;
+  padding:clamp(2.6rem,1rem + 6vw,5.4rem) 0 clamp(2.4rem,1rem + 5vw,4.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(224,162,74,.18),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;margin-bottom:.4em}
+.hero .kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--accent);border:1px solid rgba(224,162,74,.45);border-radius:999px;
+  padding:.25rem .85rem;margin-bottom:1rem;background:rgba(224,162,74,.08);
+}
+.hero p.lead{color:#cfccec;font-size:clamp(1rem,.95rem + .35vw,1.16rem);max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.4rem;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#2a1c05;box-shadow:0 8px 22px rgba(224,162,74,.3)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#eeb463;transform:translateY(-2px);text-decoration:none;color:#2a1c05}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.1);color:#fff;text-decoration:none}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.42);border:1px solid rgba(255,255,255,.14)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.82rem;color:#a8a5c8;padding:.6rem .9rem;background:rgba(0,0,0,.28)}
+/* stat strip */
+.stats{background:var(--bg-2);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.5rem 0}
+.stat{text-align:center;padding:.4rem .6rem;border-radius:var(--radius)}
+.stat b{display:block;font-size:clamp(1.3rem,1rem + 1vw,1.9rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+/* sections */
+section{padding:clamp(2.6rem,1rem + 5vw,4.6rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head .eyebrow{font-size:.8rem;letter-spacing:.2em;color:var(--accent);text-transform:uppercase;font-weight:700}
+.section-head p{color:var(--ink-soft)}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.about-grid img{border-radius:18px;box-shadow:var(--shadow);width:100%;aspect-ratio:5/4;object-fit:cover}
+.pill-list{list-style:none;padding:0;margin:1rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem}
+.pill-list li{background:var(--bg-2);border:1px solid var(--line);border-radius:999px;padding:.28rem .85rem;font-size:.85rem;color:var(--brand)}
+/* cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--bg-2);border-radius:999px;
+  padding:.38rem .95rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  border:1px solid var(--line);background:var(--bg-2);border-radius:999px;
+  padding:.45rem .95rem;font-size:.9rem;color:var(--ink);min-width:min(240px,60vw);
+}
+.search-box input:focus{outline:3px solid rgba(75,63,168,.25);border-color:var(--brand-2)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfb9e6}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-tag{align-self:flex-start;font-size:.74rem;letter-spacing:.08em;color:var(--brand);background:var(--accent-soft);border-radius:6px;padding:.15rem .55rem;font-weight:700}
+.card h3{margin:0;font-size:1.06rem}
+.card p{font-size:.92rem;color:var(--ink-soft);margin:0}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.84rem;color:var(--ink-soft);flex-wrap:wrap}
+.icon-btn{
+  border:1px solid var(--line);background:var(--bg-2);border-radius:999px;
+  padding:.22rem .7rem;cursor:pointer;font-size:.82rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;
+  transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.icon-btn[aria-pressed="true"]{background:var(--accent-soft);color:#6a4a10;border-color:var(--accent)}
+.empty-hint{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:var(--bg-2);border:1px dashed var(--line);border-radius:var(--radius)}
+/* guide */
+.guide{background:linear-gradient(180deg,#fff 0%,var(--bg) 100%)}
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem}
+.guide-item{background:var(--bg-2);border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:12px;padding:1.2rem 1.3rem}
+.guide-item span.num{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.1em}
+.guide-item h3{margin:.25rem 0 .4rem}
+.guide-item p{font-size:.94rem;color:var(--ink-soft);margin:0}
+/* story */
+.story{background:var(--night);color:#d8d5ee}
+.story h2{color:#fff}
+.story .section-head p{color:#a9a6c9}
+.story-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,3rem);align-items:start}
+.story p{color:#c4c1e0;font-size:.97rem}
+.story-quote{
+  border-left:3px solid var(--accent);background:rgba(255,255,255,.05);
+  padding:1rem 1.2rem;border-radius:0 12px 12px 0;margin:1.2rem 0;color:#efedfb;font-style:italic;
+}
+.story img{border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.45);width:100%;aspect-ratio:3/4;object-fit:cover}
+/* faq */
+.faq-list{max-width:52em}
+.faq-item{background:var(--bg-2);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;cursor:pointer;
+}
+.faq-item button:hover{background:#faf9ff}
+.faq-item button:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-item .plus{color:var(--brand-2);font-size:1.3rem;line-height:1;transition:transform .25s}
+.faq-item button[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-panel p{padding-bottom:1rem;margin:0;font-size:.95rem;color:var(--ink-soft)}
+/* contact */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,1rem + 4vw,3.2rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#dcd9f5}
+.cta .btn-primary{box-shadow:none}
+/* footer */
+.site-footer{background:#12112a;color:#a19ec2;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#b6b3d6}
+.site-footer a:hover,.site-footer a:focus-visible{color:var(--accent)}
+.footer-bottom{border-top:1px solid #262445;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8481a6}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--night);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  font-size:.9rem;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(18,17,42,.6);display:none;place-items:center;
+  z-index:150;padding:1.2rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:var(--bg-2);border-radius:18px;max-width:460px;width:100%;padding:1.6rem 1.7rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);position:relative;
+}
+.modal h3{margin-top:0}
+.modal p{font-size:.94rem;color:var(--ink-soft)}
+.modal-close{
+  position:absolute;right:.8rem;top:.6rem;border:0;background:none;font-size:1.4rem;cursor:pointer;
+  color:var(--ink-soft);line-height:1;padding:.3rem;
+}
+.modal-close:focus-visible{outline:3px solid var(--accent);border-radius:6px}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--bg-2);color:var(--brand);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);display:none;place-items:center;z-index:90;
+}
+.back-top.show{display:grid}
+.back-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{max-width:640px}
+  .about-grid{grid-template-columns:1fr}
+  .about-grid img{max-width:600px}
+  .story-grid{grid-template-columns:1fr}
+  .story img{max-width:460px;aspect-ratio:4/3}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{margin-left:0;width:100%;display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .2rem}
+  .main-nav a{padding:.55rem .9rem;border-radius:10px}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-actions .btn{flex:1 1 auto;text-align:center}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column}
+}
+@media (max-width:480px){
+  .card-grid{grid-template-columns:1fr}
+  .stat b{font-size:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top" aria-label="午夜三区 首页">
+      <span class="brand-mark" aria-hidden="true">三</span>
+      <span>午夜三区</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#about" aria-current="true">栏目定位</a></li>
+        <li><a href="#picks">精选片单</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#story">幕后故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <div id="top" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">Midnight Three Zone</span>
+        <h1>午夜三区</h1>
+        <p class="lead">把凌晨三点留给好看的故事。午夜三区是一档聚焦深夜影像与都市夜生活的品牌栏目，用克制的镜头语言整理夜归人的情绪，并为观众提供久干免费观看的精选入口与清晰的观影指引。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/midnight3zone-hero/880/660" alt="午夜三区栏目夜拍画面：城市高楼灯光与午夜街景" width="880" height="660" loading="eager" decoding="async">
+        <figcaption>午夜三区 · 城市夜景系列封面，取自凌晨时段的街头取景。</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats" aria-label="栏目数据概览">
+    <div class="container stats-grid">
+      <div class="stat"><b>38</b><span>已上线深夜短片</span></div>
+      <div class="stat"><b>6</b><span>城市取景地</span></div>
+      <div class="stat"><b>12</b><span>专题策展期</span></div>
+      <div class="stat"><b>24h</b><span>久干免费观看入口</span></div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">栏目定位</span>
+        <h2 id="about-title">午夜三区在做什么</h2>
+        <p>午夜三区不追逐喧闹的热点，而是把镜头交给深夜仍然亮着的地方：末班地铁、便利店、通宵书店、天台与江边。我们把这类影像称为「深夜叙事」，并围绕它建立了一套可持续的栏目标准。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>栏目名称中的「三区」指代内容的三层结构：城市空间、个体情绪与时间感。每个上线作品都需要回答三个问题——它发生在哪、谁在深夜醒着、这段时间为观看者留下了什么。正因为有这套自检标准，午夜三区的片单增长不快，但每一部都能在二十分钟内讲明白一件事。</p>
+          <p>我们也把久干免费观看入口做成公开、可检索的形式：不设置跳转陷阱，不做诱导式弹窗，只提供片名、时长、题材与适配的观看时段。对许多夜归观众来说，需要的不是海量片库，而是一个能快速判断「现在适不适合看」的清单。</p>
+          <p>从 2021 年第一期深夜街拍专题开始，午夜三区逐步形成了夜拍、访谈、声音记录三条内容线，并与独立摄影师、夜间电台主持、城市观察者保持长期合作，让栏目具有稳定的视角而非一次性的流量选题。</p>
+          <ul class="pill-list">
+            <li>深夜影像策展</li>
+            <li>城市夜生活观察</li>
+            <li>久干免费观看指引</li>
+            <li>独立创作者合作</li>
+            <li>声音与文字记录</li>
+          </ul>
+        </div>
+        <img src="https://picsum.photos/seed/midnight3zone-about/720/576" alt="午夜三区栏目拍摄现场：摄影师在夜间天台调试设备" width="720" height="576" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <!-- Picks -->
+  <section id="picks" aria-labelledby="picks-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">精选片单</span>
+        <h2 id="picks-title">午夜三区精选片单</h2>
+        <p>按题材与观看时段筛选，找到适合此刻的一部。搜索结果会实时过滤，标签可多选切换；喜欢与收藏可保留在本页会话中。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="城市夜拍" aria-pressed="false">城市夜拍</button>
+        <button class="chip" data-filter="人物访谈" aria-pressed="false">人物访谈</button>
+        <button class="chip" data-filter="声音记录" aria-pressed="false">声音记录</button>
+        <button class="chip" data-filter="短剧叙事" aria-pressed="false">短剧叙事</button>
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索片单</label>
+          <input id="searchInput" type="search" placeholder="搜索片名或题材…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="城市夜拍" data-name="末班地铁的第三站">
+          <img src="https://picsum.photos/seed/midnight3zone-card1/640/400" alt="末班地铁的第三站：深夜地铁站台与列车灯光" width="640" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="card-tag">城市夜拍</span>
+            <h3>末班地铁的第三站</h3>
+            <p>跟随末班车记录三个换乘站的深夜人流，观察城市在零点之后的呼吸节奏。</p>
+            <div class="card-foot">
+              <span>时长 18 分钟</span>
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-count">128</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人物访谈" data-name="便利店夜班店长">
+          <img src="https://picsum.photos/seed/midnight3zone-card2/640/400" alt="便利店夜班店长访谈：深夜便利店收银台灯光" width="640" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="card-tag">人物访谈</span>
+            <h3>便利店夜班店长</h3>
+            <p>在一家二十四小时便利店，夜班店长讲述他见过的深夜客人图鉴与城市细节。</p>
+            <div class="card-foot">
+              <span>时长 22 分钟</span>
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-count">203</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="声音记录" data-name="凌晨电台的空白时段">
+          <img src="https://picsum.photos/seed/midnight3zone-card3/640/400" alt="凌晨电台的空白时段：夜间录音室调音台" width="640" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="card-tag">声音记录</span>
+            <h3>凌晨电台的空白时段</h3>
+            <p>记录一位夜间电台主持人的三小时直播，以及他在空白时段里的独白与选曲。</p>
+            <div class="card-foot">
+              <span>时长 26 分钟</span>
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-count">96</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="短剧叙事" data-name="天台上的第三个约">
+          <img src="https://picsum.photos/seed/midnight3zone-card4/640/400" alt="天台上的第三个约：深夜天台与城市天际线" width="640" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="card-tag">短剧叙事</span>
+            <h3>天台上的第三个约</h3>
+            <p>两位陌生人在同一座天台三次相遇，关于一段没有说出口的深夜约定。</p>
+            <div class="card-foot">
+              <span>时长 14 分钟</span>
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-count">175</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市夜拍" data-name="跨江大桥的午夜车流">
+          <img src="https://picsum.photos/seed/midnight3zone-card5/640/400" alt="跨江大桥的午夜车流：深夜桥梁与车灯轨迹" width="640" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="card-tag">城市夜拍</span>
+            <h3>跨江大桥的午夜车流</h3>
+            <p>用长曝光记录跨江大桥的午夜车灯，讨论城市夜间的流动感与孤独感。</p>
+            <div class="card-foot">
+              <span>时长 12 分钟</span>
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-count">142</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人物访谈" data-name="通宵书店的守夜人">
+          <img src="https://picsum.photos/seed/midnight3zone-card6/640/400" alt="通宵书店的守夜人：深夜书店书架与阅读灯" width="640" height="400" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="card-tag">人物访谈</span>
+            <h3>通宵书店的守夜人</h3>
+            <p>探访一家通宵书店，听守夜人聊深夜读者的阅读偏好与城市里的安静角落。</p>
+            <div class="card-foot">
+              <span>时长 20 分钟</span>
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-count">88</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配的片单，试试其他关键词或切换筛选标签。</p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guide-title">久干免费观看怎么用</h2>
+        <p>在午夜三区，久干免费观看指的是一套公开可查的免费观看路径说明。我们把入口、时段与设备适配写成清晰的四步，方便你在深夜快速找到内容。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="guide-item">
+          <span class="num">STEP 01</span>
+          <h3>先确认时段</h3>
+          <p>栏目内容按时段适配：夜间短片适合 22:00—01:00，声音记录适合 01:00—03:00，访谈类适合周末白天回看。选择与当前状态匹配的片单，观看体验会更完整。</p>
+        </div>
+        <div class="guide-item">
+          <span class="num">STEP 02</span>
+          <h3>登录公开入口</h3>
+          <p>久干免费观看入口以公开页面形式提供索引，无需注册即可查看分集目录与简介。需要保存进度时，可自愿创建本地收藏列表，数据仅保存在你当前设备。</p>
+        </div>
+        <div class="guide-item">
+          <span class="num">STEP 03</span>
+          <h3>适配你的设备</h3>
+          <p>手机端横屏更适合夜拍类画面，平板适合访谈字幕，桌面端建议开启夜间模式降低亮度。所有页面均支持响应式布局，缩放窗口不会截断内容。</p>
+        </div>
+        <div class="guide-item">
+          <span class="num">STEP 04</span>
+          <h3>留下反馈</h3>
+          <p>如果某个片单的入口失效或简介有误，可通过页脚邮箱反馈；我们会在每周一次的更新中修正，并在 FAQ 中同步近期调整记录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" class="story" aria-labelledby="story-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">幕后故事</span>
+        <h2 id="story-title">午夜三区的创作方式</h2>
+        <p>一个深夜栏目如何保持稳定更新：从选题会到成片，我们保留了四道关卡。</p>
+      </div>
+      <div class="story-grid">
+        <div>
+          <p>午夜三区的选题会固定安排在每周日晚间，团队会把过去一周收到的城市观察笔记摊在桌上，逐条判断是否具备「三区」结构。多数想法会在这一关被放弃，因为它们更像新闻而不是影像。</p>
+          <p>拍摄阶段采用小团队作业，通常一名摄影、一名录音、一名现场记录。我们尽量不布置灯光，也不要求被访者重复动作，让深夜本身成为画面的光源。这种做法让画面偶有噪点，但保留了真实的城市质感。</p>
+          <div class="story-quote">「凌晨三点不是效果，是一种可以被裁剪的时间。我们要做的，是让观众相信这段时间真的存在。」——栏目组创作手记</div>
+          <p>剪辑阶段只保留能推进理解的段落。我们的成片很少有超过二十五分钟的作品，因为深夜观众的注意力更短，也更诚实。久干免费观看的入口页面同样遵循这一原则：三屏之内必须给出关键信息。</p>
+          <p>最后一道关卡是回看。每期播出两周后，团队会重新观看并写下复盘，记录哪些镜头被反复提及、哪些段落被跳过。这些复盘构成了午夜三区持续更新的底层资料库。</p>
+        </div>
+        <img src="https://picsum.photos/seed/midnight3zone-story/600/800" alt="午夜三区剪辑室：夜间剪辑工作台与显示器" width="600" height="800" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于午夜三区的常见问题</h2>
+        <p>点击问题展开答案，内容会随栏目更新同步调整。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button aria-expanded="false">午夜三区的内容多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>常规更新为每两周一部深夜影像，每月一期人物访谈，声音记录按季度推出。特殊专题（如城市夜行计划）会在节令前后增加一次特别更新，具体排期见精选片单的标签分类。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false">久干免费观看是否需要付费？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>午夜三区提供的久干免费观看指引为公开索引，不收取观看费用，也不要求绑定支付方式。若遇到要求付费或跳转第三方付费页面的情况，请以本页说明为准，并通过页脚邮箱反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false">为什么部分片单只在特定时段显示？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>部分声音记录与夜拍内容采用了时段推荐策略，目的是让观看氛围与内容节奏匹配。若你希望在白天观看，可在筛选栏切换「全部」标签，所有片单仍可正常访问。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false">可以把片单收藏或分享给朋友吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>可以。每张卡片的收藏按钮会在当前会话内记录状态，页脚提供复制本页链接的入口，复制成功会有提示。分享时建议同时附上片名和时长，方便对方判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false">栏目接受创作者投稿吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>接受。我们更关注真实发生过的深夜场景与长期观察，不追求设备规格。投稿请附上三分钟以内的片段或文字观察笔记，团队会在十个工作日内回复是否进入选题会。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="contact-title">和午夜三区一起记录深夜</h2>
+          <p>无论你是夜班工作者、独立创作者，还是喜欢在凌晨独自看片的观众，都欢迎留下你的城市观察。我们会挑选合适的记录进入下一期专题。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="submitBtn">我要投稿</button>
+            <button class="btn btn-ghost" id="copyLinkBtn" style="border-color:rgba(255,255,255,.5)">复制本页链接</button>
+          </div>
+        </div>
+        <div>
+          <h3 style="color:#fff">栏目联系</h3>
+          <p style="margin:0">投稿与合作：hello@midnight-three.example<br>
+          更新节奏：每两周一次，周一 03:00 上线<br>
+          内容范围：深夜影像、城市观察、声音记录</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>午夜三区</h3>
+        <p style="margin:0">把凌晨三点留给好看的故事。午夜三区是聚焦深夜影像与都市夜生活的品牌栏目，持续提供久干免费观看的公开索引与观看指南。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#about">栏目定位</a></li>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#story">幕后故事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注</h3>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#picks">夜间片单更新</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 午夜三区 Midnight Three Zone · 保留所有权利</span>
+      <span>内容为栏目企划与创作记录，片单信息以页面说明为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>请将你的深夜观察笔记或三分钟以内的片段链接，发送至 <strong>hello@midnight-three.example</strong>，邮件标题注明「午夜三区投稿」。团队会在十个工作日内回复是否进入选题会。</p>
+    <p id="modalTip" style="margin:0;font-size:.85rem">当前设备暂未接入在线表单，请使用邮箱提交。</p>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* active nav highlight */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(l){ l.removeAttribute('aria-current'); });
+          var idx = sections.indexOf(en.target);
+          if(idx > -1) navLinks[idx].setAttribute('aria-current','true');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) obs.observe(s); });
+  }
+
+  /* filters + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '') + ' ' + card.textContent.toLowerCase();
+      var okCat = activeCat === 'all' || cat === activeCat;
+      var okSearch = !q || name.toLowerCase().indexOf(q) > -1;
+      var show = okCat && okSearch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* like / fav */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var favBtn = card.querySelector('.fav-btn');
+    var countEl = card.querySelector('.like-count');
+    likeBtn.addEventListener('click', function(){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(countEl.textContent, 10);
+      likeBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      countEl.textContent = pressed ? n - 1 : n + 1;
+      likeBtn.innerHTML = (pressed ? '♡ 喜欢 ' : '♥ 已喜欢 ') + '<span class="like-count">' + countEl.textContent + '</span>';
+      countEl = card.querySelector('.like-count');
+      showToast(pressed ? '已取消喜欢' : '已记录喜欢');
+    });
+    favBtn.addEventListener('click', function(){
+      var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      favBtn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* FAQ */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var btn = item.querySelector('button');
+    var panel = item.querySelector('.faq-panel');
+    btn.addEventListener('click', function(){
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      if(open){
+        panel.style.maxHeight = '0px';
+      }else{
+        panel.style.maxHeight = panel.scrollHeight + 40 + 'px';
+      }
+    });
+  });
+
+  /* modal */
+  var modal = document.getElementById('modal');
+  function openModal(){ modal.classList.add('show'); document.getElementById('modalClose').focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+
+  /* copy link */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); })
+      .catch(function(){ fallbackCopy(url); });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
